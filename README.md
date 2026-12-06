@@ -57,9 +57,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name:** ____________________________
+**Name:** Neethiventhan.N
 
-**Register No:** ______________________
+**Register No:** 212223100038
 
 ## Output
 
@@ -67,6 +67,9 @@ Compare the original, opened, and closed images.
 
 - The input image is displayed.
 - The image serves as the source for morphological processing.
+
+<img width="535" height="427" alt="Screenshot 2026-11-18 at 8 53 15 AM" src="https://github.com/user-attachments/assets/1f9f23b7-8ddd-4add-9301-143d9a0f0063" />
+
 
 ### Opening Operation
 
@@ -76,6 +79,8 @@ Compare the original, opened, and closed images.
 - Thin protrusions and isolated pixels are eliminated.
 - Object boundaries become smoother.
 
+<img width="974" height="392" alt="Screenshot 2026-11-18 at 8 53 23 AM" src="https://github.com/user-attachments/assets/7fc7b245-e300-4541-b212-1727c4b56c9e" />
+
 ### Closing Operation
 
 - Original image is displayed.
@@ -83,6 +88,12 @@ Compare the original, opened, and closed images.
 - Small holes and gaps inside objects are filled.
 - Broken regions are connected.
 - Object boundaries become more continuous.
+
+<img width="979" height="390" alt="Screenshot 2026-11-18 at 8 53 27 AM" src="https://github.com/user-attachments/assets/0ccc1d7e-eaaa-41b1-b1ac-0de906e181e6" />
+
+<img width="978" height="267" alt="Screenshot 2026-11-18 at 8 53 33 AM" src="https://github.com/user-attachments/assets/ff363241-4fea-4bbc-baf3-8149419b0887" />
+
+<img width="308" height="93" alt="Screenshot 2026-11-18 at 8 53 36 AM" src="https://github.com/user-attachments/assets/f630bb65-9619-47d2-abde-9bc9ea80463f" />
 
 ## Applications
 
